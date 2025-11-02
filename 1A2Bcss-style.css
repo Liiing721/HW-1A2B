@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: auto;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+}
+
+.title {
+  font-family: "DynaPuff", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  text-align: center;
+  margin-bottom: 20px; 
+}
+
+.btn-group .btn {
+  font-family: "DynaPuff", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 600; 
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+/* 輸入框區域樣式 */
+.input-section {
+  margin: 15px 0;
+  padding: 8px 10px; 
+  background-color: #f6f5ad;
+  border-radius: 10px;
+  border: 2px solid #dee2e6;
+}
+
+.input-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px; 
+  font-size: 15px;
+  color: #495057;
+}
+
+.guessInput {
+  width: 300px;
+  height: 45px; 
+  font-size: 22px; 
+  text-align: left;
+  padding: 0 15px;
+  display: inline-block;
+  margin-right: 15px;
+  border: 2px solid #007bff;
+  border-radius: 5px;
+  font-family: "DynaPuff", system-ui;
+  letter-spacing: 5px;
+  vertical-align: middle;
+}
+
+.guess-btn {
+  height: 45px; 
+  padding: 0 20px;
+  font-size: 16px; 
+  vertical-align: middle; 
+}
+
+/* 數字鍵盤區域樣式 */
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 250px;
+}
+
+.num-btn {
+  width: 70px;
+  height: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  font-family: "DynaPuff", system-ui;
+  transition: all 0.2s ease;
+  
+}
+
+
+.num-btn:active {
+     background-color: #a2d5ea;
+  
+}
+
+/* 歷史記錄樣式 */
+.history-item {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  background-color: rgb(202, 236, 249);
+  border-radius: 5px;
+  border-left: 4px solid #007bff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+ 
+  
+}
+
+.history-panel {
+  height: clamp(180px, 35vh, 280px); 
+  overflow-y: auto;
+  
+}
+
+
+.game-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+@media (max-width: 768px) {
+  .guessInput {
+    width: 250px;
+    margin-right: 10px;
+  }
+  
+  .calculator-grid {
+    max-width: 200px;
+    gap: 8px;
+  }
+  
+  .num-btn {
+    width: 60px;
+    height: 45px;
+    font-size: 16px;
+  }
+}
